@@ -1,4 +1,4 @@
-| [**Home**](home) | [Escopo e Cronograma](escopo) | [Processo](processo) | [Design](design) | [Configuração](configuracao) | [Arquitetura](arquitetura) | [Código](codigo) | [BD](banco_dados) | [Qualidade](qualidade) | [Utilização](utilizacao) |
+| [**Home**](home)  | [Processo](processo) |  [Configuração](configuracao) | [Arquitetura](arquitetura) | [BD](banco_dados)  |
 | :--------------: | :---------------------------: | :------------------: | :--------------: | :--------------------------: | :------------------------: | :--------------: | :---------------: | :--------------------: | :----------------------: |
 
 <img src="resources/logo.svg" width="300">
