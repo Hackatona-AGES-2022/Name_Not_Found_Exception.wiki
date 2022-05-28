@@ -1,5 +1,5 @@
-| [**Home**](home) | [Processo](processo) |  [Configuração](configuracao) | [Arquitetura](arquitetura) |  [BD](banco_dados) | 
-| :--------------: | :---------------------------: | :------------------: | :--------------: | :--------------------------: | :------------------------: | :--------------: | :---------------: | :--------------------: | :----------------------: |
+| [Home](home) | [Configuração](configuracao) | [**Arquitetura**](arquitetura) | [BD](banco_dados) 
+| :----------: | :---------------------------: | :------------------: | :--------------: | 
 
 <img src="resources/images/logo.jpeg" >
 
