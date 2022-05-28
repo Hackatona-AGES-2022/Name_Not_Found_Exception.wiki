@@ -1,4 +1,4 @@
-| [**Home**](home)  | [Processo](processo) |  [Configuração](configuracao) | [Arquitetura](arquitetura) | [BD](banco_dados)  |
+| [**Home**](home)  | [Processo](processo) |  [Configuração](configuracao) | [Arquitetura](arquitetura) | [BD](banco_dados) 
 | :--------------: | :---------------------------: | :------------------: | :--------------: | :--------------------------: | :------------------------: | :--------------: | :---------------: | :--------------------: | :----------------------: |
 
 <img src="resources/logo.svg" width="300">
